@@ -90,7 +90,7 @@ O mapa e as dependências:
 Onde foi testado:
 
 - macOS em Apple Silicon, no Chrome e nos motores Chromium, Firefox e WebKit do Playwright, de 320 a 1920 px. O aplicativo Safari, leitor de tela e toque em aparelho de verdade não foram testados.
-- Linux e Windows não foram testados em máquina própria.
+- Linux: só a suíte, no Ubuntu do GitHub Actions (execução [51765847687](https://github.com/edsuuu/repostroll/actions/runs/51765847687)). Lá o Firefox não tem WebGL 2, e os testes do mapa não rodam nele. Ninguém usou o repostroll num Linux à mão. Windows não foi testado.
 - Sem WebGL 2 não há mapa; árvore, busca e índice continuam.
 - A fluidez foi medida com GPU. Em WebGL por software o mapa abre, mas pode ficar lento.
 

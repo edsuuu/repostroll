@@ -90,4 +90,4 @@ Cada critério é conferido com o comando indicado ou por teste automático; o r
 - A fluidez é medida em Chrome com GPU num Mac ARM. Em WebGL por software (CI, máquinas sem GPU) o mapa abre, mas o critério 6 não é cobrado.
 - Firefox e Safari rodam os mesmos testes pelo Playwright; o que não passar fica escrito como limite no README.
 - "Abrir no editor" é conferido pelo formato do link. O clique de verdade abre uma janela na máquina do dono, então fica para ele conferir uma vez.
-- O CI só roda de verdade depois que o dono publicar o repositório no GitHub.
+- O CI roda no GitHub desde a publicação, em 23/12/2026. A execução mais nova da `main` é a [51765847687](https://github.com/edsuuu/repostroll/actions/runs/51765847687).

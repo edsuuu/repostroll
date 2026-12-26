@@ -14,7 +14,7 @@ A demo do Zed foi percorrida com Tab a 375, 768 e 1440 px, nos dois temas: as ci
 
 Depois da suíte nos três motores, o clone saiu com `rm -rf`, sem sobra.
 
-Não testado: CI no Linux, aplicativo Safari, leitor de tela, toque de verdade, e as suítes `@zed`, `@gpu`, `@escala` e `@midia`.
+O CI no Linux passou depois, na execução [51765847687](https://github.com/edsuuu/repostroll/actions/runs/51765847687): Chromium com 133 testes, WebKit com 131 e Firefox com 89. Os outros pularam: no Firefox são 86, contra 42 no Chromium, porque lá ele não tem WebGL 2 e o mapa não abre. Não testado: aplicativo Safari, leitor de tela, toque de verdade, e as suítes `@zed`, `@gpu`, `@escala` e `@midia`.
 
 ## Tela em três motores, 24/12/2026
 
@@ -49,7 +49,7 @@ Os prints e o vídeo publicados não foram regravados: cinco cenas como as deles
 
 Numa rodada anterior, com o WebGL desligado à força no Firefox para imitar máquina sem placa de vídeo: 87 passam, 81 pulam e 1 falhava em `site.spec.ts`; corrigido, esse arquivo passa.
 
-Não testado: o CI novo no Linux, porque nada foi enviado; o aplicativo Safari; toque em aparelho de verdade; leitor de tela; Windows. As suítes `@zed`, `@gpu`, `@escala` e `@midia` não foram repetidas.
+O CI novo no Linux passou depois do envio (execução citada na seção anterior). Não testado: o aplicativo Safari; toque em aparelho de verdade; leitor de tela; Windows. As suítes `@zed`, `@gpu`, `@escala` e `@midia` não foram repetidas.
 
 ## Troca de nome e de direção visual, 23/12/2026
 
@@ -103,6 +103,8 @@ Firefox, Safari, leitor de tela, toque de verdade, Windows e uso manual no Linux
 Em 23/12/2026 o repositório passou a se chamar `repostroll` no GitHub. No commit `dc90b0e`, o CI (Ubuntu, Chromium) passou com 95 testes de unidade e 45 de navegador, e o Pages publicou. A página em `https://edsuuu.github.io/repostroll/` respondeu 200 a 1440 e 375 px, com prints, vídeo e links carregando e sem erro no console. O endereço antigo do repositório redireciona; o da página antiga responde 404.
 
 # Histórico: validação da v1
+
+Daqui até o fim, cada seção vale para a data dela. Onde se lê que o repositório não foi publicado ou que o CI nunca rodou no GitHub, isso mudou em 23/12/2026; a execução mais nova é a [51765847687](https://github.com/edsuuu/repostroll/actions/runs/51765847687), e a do Pages, a [51765847581](https://github.com/edsuuu/repostroll/actions/runs/51765847581).
 
 ## Validação final, 23/12/2026, sobre `e58af2e`
 
