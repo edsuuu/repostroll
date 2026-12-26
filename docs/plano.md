@@ -485,7 +485,7 @@ Igual a `docs/objetivo.md`: pasta sem Git, churn, renomeações, outras linguage
 
 ## Bloqueios (só o dono resolve)
 
-1. Criar `edsuuu/repostroll` no GitHub, fazer o push e ligar o GitHub Pages. Nenhum agente faz push. O CI só roda de verdade depois disso.
+1. Criar `edsuuu/repostroll` no GitHub, fazer o push e ligar o GitHub Pages. **Resolvido em 23/12/2026:** o CI roda e a página está no ar.
 2. Publicar no npm para o comando virar `npx repostroll`. Sem isso a v1 se instala por clone.
 3. `$HOME/projects/zed/.git`: o teste de `--numstat` do primeiro planejamento fez o Git baixar blobs e deixou o resto `objects/pack/tmp_pack_FGyKis` (conferido em 22/12/2026: 184 packs, 141 MB, 1 item de lixo). Nada foi apagado. Para limpar: `git -C $HOME/projects/zed gc`.
 4. Skills sugeridas pelo primeiro planejador e não instaladas, porque a instalação pede confirmação (números dele, não conferidos): `cloudai-x/threejs-skills@threejs-performance` e `@threejs-interaction` para T4 e T5; `addyosmani/web-quality-skills@accessibility` para T5 e T7. Revise o `SKILL.md` antes de instalar. O plano funciona sem elas.

@@ -176,7 +176,7 @@ O maior risco não era desempenho, era o mapa ser bonito e ilegível. `1-ilegive
 5. Altura por raiz quadrada da razão com o arquivo mais alterado (sem contar arquivo de trava), com teto de 7% do lado da cidade, para um arquivo quente não tapar o bairro. Sem atividade nenhuma (`maxCommits` 0: clone sem árvores, repositório só com arquivo de trava) todo prédio fica na altura mínima, 1,5; a divisão `0/0` daria `NaN` e a cena sumiria (conferido no Node).
 6. Quantil por posto médio: valores iguais recebem o mesmo quantil e, se todos são iguais, 0,5. Mapa sem histórico fica de uma cor só, na faixa do meio, com as caixas visíveis.
 
-Não testado: Firefox, Safari, WebGL por software, workspace Rust com hífen no nome dos crates, projeto TypeScript NodeNext de verdade, repositório com 1 milhão de commits, varredura de 100 mil arquivos, extratores de TypeScript, Python, Go e PHP, CI no GitHub.
+Não testado no planejamento (o que foi provado depois está em [validacao.md](validacao.md)): Firefox, Safari, WebGL por software, workspace Rust com hífen no nome dos crates, projeto TypeScript NodeNext de verdade, repositório com 1 milhão de commits, varredura de 100 mil arquivos, extratores de TypeScript, Python, Go e PHP, CI no GitHub.
 
 ## Decisões
 
